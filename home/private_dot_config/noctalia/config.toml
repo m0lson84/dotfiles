@@ -22,7 +22,7 @@ session_placement   = "centered"
 
 [bar.default]
 background_opacity = 0.9
-end                = ["network", "bluetooth", "volume", "battery", "control-center", "session"]
+end                = ["network", "bluetooth", "volume", "battery", "session"]
 margin_edge        = 0
 margin_ends        = 0
 padding            = 10
