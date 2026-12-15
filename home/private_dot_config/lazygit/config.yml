@@ -18,6 +18,9 @@ git:
     showGraph: "always"
   parseEmoji: true
 
+update:
+  method: "never"
+
 customCommands:
   - key: "C"
     command: "clear && git cz c"
